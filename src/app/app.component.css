@@ -1,0 +1,191 @@
+/* Styles pour le body (à ajouter dans src/styles.css si possible, sinon ici) */
+/* src/styles.css */
+body {
+  margin: 0;
+  padding: 0;
+  /* Fond très clair, presque blanc */
+  background-color: #f7f9fc; 
+  /* Couleur de texte principale en Bleu Marin pour l'élégance */
+  color: #1a2c45; 
+  font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+/* -------------------------------------- */
+/* CONTENEUR PRINCIPAL */
+/* -------------------------------------- */
+/* -------------------------------------- */
+/* CONTENEUR PRINCIPAL (Carte Blanche) */
+/* -------------------------------------- */
+
+.container {
+  max-width: 550px;
+  margin: 80px auto;
+  padding: 35px;
+  border-radius: 16px; 
+  
+  /* Fond blanc pur pour contraster avec le body clair */
+  background-color: white; 
+  
+  /* Ombre douce et subtile pour l'élévation (Apple Style) */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1), 0 0 5px rgba(0, 0, 0, 0.05); 
+  border: 1px solid #e0e6ec; /* Bordure très fine et claire */
+}
+
+h1 {
+  text-align: center;
+  /* Titre en Bleu Marin Profond */
+  color: #1a2c45; 
+  font-weight: 500; 
+  margin-bottom: 30px;
+  letter-spacing: 1.5px;
+  font-size: 2.2em;
+}
+
+/* -------------------------------------- */
+/* FORMULAIRE DE RECHERCHE */
+/* -------------------------------------- */
+
+.weather-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.weather-form input {
+  flex-grow: 1;
+  padding: 14px 20px;
+  border: 1px solid #c8d3e6; /* Bordure Bleu Marin clair */
+  border-radius: 10px;
+  background-color: #f0f4f8; /* Léger fond gris-bleu */
+  color: #1a2c45;
+  font-size: 1.1em;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.weather-form input::placeholder {
+  color: #7a8fa6;
+}
+
+.weather-form input:focus {
+  outline: none;
+  border-color: #007bff; 
+  box-shadow: 0 0 0 4px rgba(0, 123, 255, 0.15); /* Éclat bleu subtil */
+  background-color: white;
+}
+
+.weather-form button {
+  padding: 14px 28px;
+  border: none;
+  border-radius: 10px;
+  /* Bouton principal en Bleu Marin (Couleur d'accent) */
+  background-color: #1a2c45; 
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 1.1em;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.weather-form button:hover {
+  background-color: #2b4566;
+  transform: translateY(-1px);
+}
+
+/* -------------------------------------- */
+/* AFFICHAGE DES DÉTAILS MÉTÉO */
+/* -------------------------------------- */
+
+.weather-details {
+    padding: 35px 30px;
+    /* Un fond très clair avec une ombre intérieure pour la profondeur */
+    background-color: white; 
+    border-radius: 15px; 
+    border: 1px solid #e0e6ec;
+    box-shadow: inset 0 0 15px rgba(0, 0, 0, 0.03); /* Ombre douce intérieure */
+    text-align: center;
+}
+
+.weather-details h3 {
+    color: #1a2c45;
+    font-size: 2em; 
+    font-weight: 600;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.location-country {
+    font-size: 1.1em;
+    color: #7a8fa6; /* Gris Bleu pour les détails secondaires */
+    margin-bottom: 25px;
+}
+
+.temp-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 40px 0;
+}
+
+.temp {
+    font-size: 7em; 
+    font-weight: 700;
+    /* Température : Jaune pour le contraste vif sur le fond clair */
+    color: #ff9800; 
+    line-height: 1;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+    margin-bottom: 10px;
+}
+
+.description {
+    font-size: 1.8em;
+    color: #4a6582; /* Bleu gris pour la description */
+    text-transform: capitalize;
+    font-weight: 300;
+    letter-spacing: 0.5px;
+}
+
+/* Métriques secondaires */
+.metrics {
+    margin-top: 40px;
+    padding-top: 25px;
+    border-top: 1px solid #e0e6ec; /* Ligne de séparation très claire */
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    flex-wrap: wrap; 
+}
+
+.metrics p {
+    margin: 0;
+    font-size: 0.95em;
+    line-height: 1.4;
+    padding: 12px 15px;
+    background-color: #f7f9fc; /* Fond légèrement plus foncé que le body */
+    border-radius: 8px;
+    flex: 1 1 calc(33% - 15px); 
+    min-width: 120px; 
+    text-align: center;
+    color: #7a8fa6; /* Texte des labels */
+    border: 1px solid #e0e6ec;
+}
+
+.metrics strong {
+    display: block; 
+    font-size: 1.3em;
+    color: #1a2c45; /* Les valeurs sont en Bleu Marin pour les mettre en valeur */
+    margin-top: 8px;
+    font-weight: 600;
+}
+
+.error-message {
+    color: #dc3545; /* Rouge d'alerte */
+    background-color: #fff0f0;
+    border: 1px solid #dc3545;
+    padding: 18px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 500;
+    margin-top: 25px;
+}
